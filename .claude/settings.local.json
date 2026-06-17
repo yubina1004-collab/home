@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx shadcn@latest add button card input label badge textarea select --yes)"
+      "Bash(npx shadcn@latest add button card input label badge textarea select --yes)",
+      "mcp__PlayMCP__1fate-get_year_fortune"
     ]
   }
 }
